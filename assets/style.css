@@ -1,0 +1,195 @@
+body {
+    font-family: 'Roboto', sans-serif;
+    padding: 0;
+    margin: 0;
+}
+
+.navbar {
+    position: fixed;
+    margin-top: 10px;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+.navbar a {
+    background-color: whitesmoke;
+    padding: 10px 25px;
+    border-radius: 7px;
+    text-decoration: none;
+}
+
+.glass {
+    background: rgba(255, 255, 255, 0.2);
+    border-radius: 10px;
+    padding: 20px;
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+}
+
+.hero div {
+    /* display: inline; */
+}
+
+section {
+    height: 500px;
+    padding: 10px;
+}
+
+section .skills {
+    /* padding: 0px; */
+    
+}
+
+.section h2 {
+    font-size: 33px;
+    text-align: center;
+}
+
+/* .section .experience {
+    min-height: 250px;
+} */
+
+.experience {
+    padding: 30px 20px;
+    min-height: 600px;
+    height: auto;
+}
+
+.experience-container {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.experience-content {
+    color: black;
+}
+
+.experience-item {
+    background: rgba(255, 255, 255, 0.1);
+    border-left: 5px solid #4a90e2;
+    border-radius: 8px;
+    padding: 25px;
+    transition: all 0.3s ease;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+.experience-item:hover {
+    transform: translateX(10px);
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.2);
+    background: rgba(255, 255, 255, 0.15);
+}
+
+.experience-header {
+    margin-bottom: 15px;
+    border-bottom: 2px solid rgba(255, 255, 255, 0.2);
+    padding-bottom: 15px;
+}
+
+.experience-header h3 {
+    margin: 0 0 10px 0;
+    font-size: 24px;
+    color: #ffffff;
+}
+
+.experience-header .company {
+    display: block;
+    font-size: 18px;
+    font-weight: bold;
+    color: #4a90e2;
+    margin-bottom: 5px;
+}
+
+.experience-header .period {
+    display: block;
+    font-size: 14px;
+    color: rgba(255, 255, 255, 0.7);
+    font-style: italic;
+}
+
+.experience-content ul {
+    margin: 10px 0;
+    padding-left: 25px;
+    font-size: 16px;
+    line-height: 1.8;
+}
+
+.experience-content ul li {
+    margin-bottom: 10px;
+    color: #f0f0f0;
+}
+
+.experience-content ul li::marker {
+    color: #4a90e2;
+    font-size: 1.2em;
+}
+
+section:nth-child(even) {
+    background-color: lightslategrey;
+    color: aliceblue;
+}
+
+.skills-block {
+    width: 100%;
+}
+
+.skills-items {
+    display: inline-block;
+    vertical-align: top;
+    border-style: solid;
+    border-width: 2px;
+    border-radius: 5px;
+    margin: 5px;
+    width: 45%;
+    font-size: 30px;
+}
+
+.formation {
+    background-image: url('/assets/images/grid-line.png');
+    background-repeat: repeat;
+}
+
+.formation h2 {
+    color: black;
+}
+
+.formation-container {
+    width: 100%;
+}
+
+.formation-item {
+    display: inline-block;
+    vertical-align: top;
+    border-style: solid;
+    border-radius: 4px;
+    padding: 15px;
+    width: 28%;
+    margin: 4px;
+    color: black;
+}
+
+.hero {
+    background-image: url('/assets/images/image-hero1.jpg');
+    background-size: cover;
+}
+
+.about {
+    padding: 25px;
+}
+
+.about-me {
+    font-size: 35px;
+    color: aliceblue;
+}
+
+footer {
+    height: 65px;
+    background-color:slategrey;
+    padding: 10px;
+    color: azure;
+    font-size: 24px;
+}
